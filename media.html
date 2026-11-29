@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Field Photography Gallery | SE Borehole Engineering</title>
+  <meta name="description"
+    content="Browse SE Borehole Engineering field photography showing truck-mounted drilling rigs, geophysical siting, yield testing, and completed stations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="index.html" class="brand-mark" aria-label="SE Borehole Engineering Home">
+        <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo">
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">SE BOREHOLE</span>
+          <span class="brand-mark__sub">Water &amp; Geotechnical Engineering</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="sales.html" class="nav-link">Sales</a>
+        <a href="our-work.html" class="nav-link">Our Work</a>
+        <a href="why-us.html" class="nav-link">Why Us</a>
+        <a href="media.html" class="nav-link" aria-current="page">Media</a>
+        <a href="connect.html" class="nav-link">Connect</a>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary">Book Survey</a>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer"
+          aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo"
+        style="height:34px;">
+      <button type="button" class="mobile-drawer__close" data-nav-close aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Links">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="sales.html" class="mobile-drawer__link">Sales</a>
+      <a href="our-work.html" class="mobile-drawer__link">Our Work</a>
+      <a href="why-us.html" class="mobile-drawer__link">Why Us</a>
+      <a href="media.html" class="mobile-drawer__link" aria-current="page">Media</a>
+      <a href="connect.html" class="mobile-drawer__link">Connect</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="booking.html" class="btn btn--primary" style="width:100%;">Book Survey</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span aria-current="page">Company Media Gallery</span>
+        </nav>
+        <span class="eyebrow">Field Photography</span>
+        <h1 class="page-banner__title">Company Field Photography Gallery</h1>
+        <p class="page-banner__lead">Explore our active rig deployments, geophysical siting operations, yield discharge
+          testing, and finished borehole stations. Real field videos will be added shortly.</p>
+      </div>
+    </section>
+
+    <!-- Company Pictures Gallery (Card-Free) -->
+    <section class="section" aria-labelledby="photos-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__main">
+            <span class="eyebrow">Field Photo Library</span>
+            <h2 id="photos-heading" class="section-title">Company Pictures Gallery</h2>
+            <p class="section-lead">Filter by field category or click any photograph to inspect it in full-screen
+              lightbox view.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Filter photos by category">
+            <button type="button" class="filter-tab is-active" data-photo-filter="all" aria-pressed="true">All Photos</button>
+            <button type="button" class="filter-tab" data-photo-filter="rigs" aria-pressed="false">Drilling Machines</button>
+            <button type="button" class="filter-tab" data-photo-filter="crew" aria-pressed="false">Field Crew</button>
+            <button type="button" class="filter-tab" data-photo-filter="surveys" aria-pressed="false">Surveys</button>
+            <button type="button" class="filter-tab" data-photo-filter="stations" aria-pressed="false">Completed Stations</button>
+          </div>
+        </div>
+
+        <div class="photo-grid" data-photo-grid>
+          <article class="photo-tile photo-tile--wide" data-photo-cat="rigs">
+            <button type="button" class="photo-tile__btn" data-lightbox-open data-img-src="./assets/images/photo_2026-11-28_17-22-44.jpg"
+              data-img-title="SE Borehole Blue &amp; White Heavy Drilling Carrier"
+              data-img-caption="Heavy truck-mounted borehole rig with onboard ELGi air compressor and hydraulic drilling mast."
+              aria-label="Zoom image: SE Borehole Blue and White Heavy Drilling Carrier">
+              <img src="./assets/images/photo_2026-11-28_17-22-44.jpg" width="1170" height="620"
+                alt="Blue and white truck-mounted borehole drilling rig">
+            </button>
+            <span class="label-blue">Drilling Machines</span>
+            <h3 style="font-size:1.08rem;">SE Borehole Heavy Drilling Carrier</h3>
+          </article>
+
+          <article class="photo-tile photo-tile--wide" data-photo-cat="stations">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/photo_2026-11-28_22-14-07.jpg"
+              data-img-title="Live Clean Water Yield &amp; Pump Testing"
+              data-img-caption="Field technician verifying clear, continuous groundwater discharge from a newly cased and pumped borehole."
+              aria-label="Zoom image: Live Clean Water Yield and Pump Testing">
+              <img src="./assets/images/photo_2026-11-28_22-14-07.jpg" width="720" height="1280" style="object-position:center 18%;"
+                alt="Field technician testing flowing clean water from newly pumped borehole">
+            </button>
+            <span class="label-blue">Completed Stations</span>
+            <h3 style="font-size:1.08rem;">Live Clean Water Yield &amp; Pump Testing</h3>
+          </article>
+
+          <article class="photo-tile" data-photo-cat="crew">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/photo_2026-11-28_22-14-12.jpg"
+              data-img-title="On-Site Engineering Supervision &amp; Handover"
+              data-img-caption="Field engineer in PPE helmet and vest conducting client site walkthrough and well inspection."
+              aria-label="Zoom image: On-Site Engineering Supervision">
+              <img src="./assets/images/photo_2026-11-28_22-14-12.jpg" width="720" height="1280" style="object-position:center 54%;"
+                alt="SE Borehole site supervisor in yellow helmet inspecting well installation">
+            </button>
+            <span class="label-blue">Field Crew</span>
+            <h3 style="font-size:1.02rem;">On-Site Engineering Supervision</h3>
+          </article>
+
+          <article class="photo-tile" data-photo-cat="stations">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/photo_2026-11-28_22-14-18.jpg"
+              data-img-title="Reinforced Concrete Borehole Headworks Chamber"
+              data-img-caption="Completed concrete protective manhole chamber and threaded blue uPVC casing pipe ready for pump and plumbing tie-in."
+              aria-label="Zoom image: Reinforced Concrete Borehole Headworks Chamber">
+              <img src="./assets/images/photo_2026-11-28_22-14-18.jpg" width="728" height="1280" style="object-position:center 65%;"
+                alt="Completed concrete borehole chamber and blue casing riser">
+            </button>
+            <span class="label-blue">Completed Stations</span>
+            <h3 style="font-size:1.02rem;">Concrete Borehole Headworks Chamber</h3>
+          </article>
+
+          <article class="photo-tile" data-photo-cat="rigs">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/photo_2026-11-28_16-55-56.jpg"
+              data-img-title="Active Vertical Mast Drilling Operation"
+              data-img-caption="Blue hydraulic borehole rig actively drilling with control panel, compressor, and drill string engaged."
+              aria-label="Zoom image: Active Vertical Mast Drilling Operation">
+              <img src="./assets/images/photo_2026-11-28_16-55-56.jpg" width="720" height="1280" style="object-position:center 55%;"
+                alt="Active blue drilling rig with vertical mast and drill pipe">
+            </button>
+            <span class="label-blue">Drilling Machines</span>
+            <h3 style="font-size:1.02rem;">Active Vertical Mast Drilling Operation</h3>
+          </article>
+
+          <article class="photo-tile" data-photo-cat="rigs">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/drilling1.jpg"
+              data-img-title="Red 6x4 Truck-Mounted Rotary Rig (For Sale)"
+              data-img-caption="Heavy-duty red tandem-axle borehole drilling truck complete with drill pipe rack and steel tool cabinet."
+              aria-label="Zoom image: Red 6x4 Truck-Mounted Rotary Rig">
+              <img src="./assets/images/drilling1.jpg" width="1080" height="607"
+                alt="Red heavy-duty 6x4 rotary borehole rig for sale">
+            </button>
+            <span class="label-blue">Drilling Machines</span>
+            <h3 style="font-size:1.02rem;">Red 6x4 Rotary Rig (For Sale)</h3>
+          </article>
+
+          <article class="photo-tile" data-photo-cat="rigs">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/drilling3.jpg"
+              data-img-title="Teal Commercial DTH Rig Unit (For Sale)"
+              data-img-caption="Rear hydraulic leveling jacks and operator platform on teal commercial borehole drilling rig."
+              aria-label="Zoom image: Teal Commercial DTH Rig Unit">
+              <img src="./assets/images/drilling3.jpg" width="1000" height="750"
+                alt="Teal commercial truck-mounted DTH borehole rig">
+            </button>
+            <span class="label-blue">Drilling Machines</span>
+            <h3 style="font-size:1.02rem;">Teal Commercial DTH Rig (For Sale)</h3>
+          </article>
+
+          <article class="photo-tile" data-photo-cat="rigs">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/drilling5.jpg"
+              data-img-title="Ashok Leyland KLR ELGi Rig (For Sale)"
+              data-img-caption="Ashok Leyland drilling carrier with mounted ELGi compressor, orange deck, and drill rod storage."
+              aria-label="Zoom image: Ashok Leyland KLR ELGi Rig">
+              <img src="./assets/images/drilling5.jpg" width="1080" height="907" style="object-position:center 32%;"
+                alt="Ashok Leyland KLR borehole drilling truck">
+            </button>
+            <span class="label-blue">Drilling Machines</span>
+            <h3 style="font-size:1.02rem;">Ashok Leyland KLR Rig (For Sale)</h3>
+          </article>
+
+          <article class="photo-tile photo-tile--wide" data-photo-cat="rigs">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/drilling7.jpg"
+              data-img-title="Ashok Leyland New-Gen Carrier (For Sale)"
+              data-img-caption="Modern Ashok Leyland borehole rig carrier with blue heavy deck and green compressor housing."
+              aria-label="Zoom image: Ashok Leyland New-Gen Carrier">
+              <img src="./assets/images/drilling7.jpg" width="1080" height="907" style="object-position:center 32%;"
+                alt="Ashok Leyland white cab drilling rig truck">
+            </button>
+            <span class="label-blue">Drilling Machines</span>
+            <h3 style="font-size:1.08rem;">Ashok Leyland New-Gen Rig (For Sale)</h3>
+          </article>
+
+          <article class="photo-tile photo-tile--wide" data-photo-cat="surveys">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/survey-geophysics.png"
+              data-img-title="2D Resistivity Survey Field Profiling"
+              data-img-caption="Civil hydrogeologist operating digital resistivity survey console across open field terrain prior to drilling pegging."
+              aria-label="Zoom image: 2D Resistivity Survey Field Profiling">
+              <img src="./assets/images/survey-geophysics.png" width="1376" height="768"
+                alt="Hydrogeologist operating digital geophysical groundwater resistivity survey equipment">
+            </button>
+            <span class="label-blue">Surveys</span>
+            <h3 style="font-size:1.08rem;">2D Resistivity Survey Field Profiling</h3>
+          </article>
+
+          <article class="photo-tile photo-tile--wide" data-photo-cat="stations">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/solar-station.png"
+              data-img-title="Finished Commercial Solar Borehole Pumping Station"
+              data-img-caption="Stainless steel wellhead manifold, pressure gauges, elevated cylindrical storage tank, and adjacent photovoltaic solar array."
+              aria-label="Zoom image: Finished Commercial Solar Borehole Station">
+              <img src="./assets/images/solar-station.png" width="1376" height="768"
+                alt="Finished commercial solar-powered borehole water station">
+            </button>
+            <span class="label-blue">Completed Stations</span>
+            <h3 style="font-size:1.08rem;">Finished Commercial Solar Borehole Pumping Station</h3>
+          </article>
+
+          <article class="photo-tile photo-tile--wide" data-photo-cat="stations">
+            <button type="button" class="photo-tile__btn" data-lightbox-open
+              data-img-src="./assets/images/yield-testing.png"
+              data-img-title="Constant-Rate Discharge &amp; V-Notch Weir Test"
+              data-img-caption="Crystal-clear groundwater flowing through steel discharge pipe into calibrated measurement weir during 24-hour pumping test."
+              aria-label="Zoom image: Constant-Rate Discharge Weir Test">
+              <img src="./assets/images/yield-testing.png" width="1376" height="768"
+                alt="Clear groundwater discharging into measurement weir during yield test">
+            </button>
+            <span class="label-blue">Completed Stations</span>
+            <h3 style="font-size:1.08rem;">Constant-Rate Discharge &amp; V-Notch Weir Test</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="photo-lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lb-modal-title"
+    hidden>
+    <div class="modal-dialog modal-dialog--dark">
+      <div class="modal-head">
+        <div>
+          <span class="label-blue">Field Photo</span>
+          <h3 id="lb-modal-title" data-lb-title style="color:#FFFFFF; margin-top:2px;">Photo Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close photo lightbox">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img data-lb-img src="./assets/images/hero-rig.png" alt="Expanded field photograph"
+          style="width:100%; max-height:62vh; object-fit:contain; background:#000000;">
+        <p style="margin-top:14px; font-size:0.95rem; color:#D4D4D4;" data-lb-caption></p>
+        <div style="display:flex; justify-content:space-between; margin-top:16px;">
+          <button type="button" class="btn btn--ghost-light btn--sm" data-lb-prev>&larr; Previous</button>
+          <button type="button" class="btn btn--ghost-light btn--sm" data-lb-next>Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-mark" style="margin-bottom:14px;">
+            <span class="footer-logo-wrap">
+              <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo"
+                class="brand-mark__logo" style="height:36px;">
+            </span>
+            <span class="brand-mark__text">
+              <span class="brand-mark__name" style="color:#FFFFFF;">SE BOREHOLE</span>
+              <span class="brand-mark__sub" style="color:#A3A3A3;">Water &amp; Geotechnical Engineering</span>
+            </span>
+          </a>
+          <p style="font-size:0.9rem; color:#A3A3A3;">Verified field photography covering drilling rigs, hydrogeological siting, and water pump stations.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="sales.html">Sales</a></li>
+            <li><a href="our-work.html">Our Work</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Dispatch &amp; Booking</h4>
+          <ul class="footer-links">
+            <li><a href="why-us.html">Why Us</a></li>
+            <li><a href="connect.html">Connect &amp; FAQ</a></li>
+            <li><a href="booking.html">Book Survey</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <ul class="footer-links">
+            <li><a href="tel:0246992626">0246992626</a> / <a href="tel:0556739208">0556739208</a></li>
+            <li><a href="mailto:Seborholehaulage@gmail.com">Seborholehaulage@gmail.com</a></li>
+            <li>Location: Near Taifa Station</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SE Borehole Engineering.</span>
+        <span>Location: Near Taifa Station &middot; Tel: 0246992626 / 0556739208</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./scripts/main.js"></script>
+</body>
+
+</html>

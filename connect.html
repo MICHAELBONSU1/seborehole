@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect &amp; Regional Dispatch | SE Borehole Engineering</title>
+  <meta name="description" content="Contact SE Borehole dispatch, request a technical borehole quotation, inspect depot contacts, and read drilling and permit FAQs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="index.html" class="brand-mark" aria-label="SE Borehole Engineering Home">
+        <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo">
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">SE BOREHOLE</span>
+          <span class="brand-mark__sub">Water &amp; Geotechnical Engineering</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="sales.html" class="nav-link">Sales</a>
+        <a href="our-work.html" class="nav-link">Our Work</a>
+        <a href="why-us.html" class="nav-link">Why Us</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="connect.html" class="nav-link" aria-current="page">Connect</a>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary">Book Survey</a>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo" style="height:34px;">
+      <button type="button" class="mobile-drawer__close" data-nav-close aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Links">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="sales.html" class="mobile-drawer__link">Sales</a>
+      <a href="our-work.html" class="mobile-drawer__link">Our Work</a>
+      <a href="why-us.html" class="mobile-drawer__link">Why Us</a>
+      <a href="media.html" class="mobile-drawer__link">Media</a>
+      <a href="connect.html" class="mobile-drawer__link" aria-current="page">Connect</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="booking.html" class="btn btn--primary" style="width:100%;">Book Survey</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span aria-current="page">Connect &amp; Dispatch</span>
+        </nav>
+        <span class="eyebrow">Direct Engineering Desk</span>
+        <h1 class="page-banner__title">Connect With Regional Rig Dispatch</h1>
+        <p class="page-banner__lead">Speak directly with our hydrogeologists for meterage tenders, emergency pump recovery, municipal RFPs, or general technical inquiries.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="booking-layout">
+          <div>
+            <form id="connect-inquiry-form" class="clean-form" novalidate>
+              <div>
+                <span class="eyebrow">Engineering Inquiry</span>
+                <h2 style="font-size:1.55rem;">Request a Quote or Technical Callback</h2>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="inq-name" class="field__label">Full Name <span class="field__req">*</span></label>
+                  <input id="inq-name" name="name" type="text" class="field__input" placeholder="e.g., Jordan Vance" required>
+                  <span class="field__error" data-error-for="inq-name"></span>
+                </div>
+                <div class="field">
+                  <label for="inq-org" class="field__label">Company / Organization</label>
+                  <input id="inq-org" name="organization" type="text" class="field__input" placeholder="Optional">
+                  <span class="field__error" data-error-for="inq-org"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="inq-email" class="field__label">Email Address <span class="field__req">*</span></label>
+                  <input id="inq-email" name="email" type="email" class="field__input" placeholder="name@company.com" required>
+                  <span class="field__error" data-error-for="inq-email"></span>
+                </div>
+                <div class="field">
+                  <label for="inq-phone" class="field__label">Phone / WhatsApp <span class="field__req">*</span></label>
+                  <input id="inq-phone" name="phone" type="tel" class="field__input" placeholder="0246992626" required>
+                  <span class="field__error" data-error-for="inq-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="inq-topic" class="field__label">Inquiry Topic <span class="field__req">*</span></label>
+                  <select id="inq-topic" name="topic" class="field__select" required>
+                    <option value="site-survey">Detecting of Underground Water</option>
+                    <option value="commercial-drilling">Borehole Drilling</option>
+                    <option value="pump-install">Pump Installation</option>
+                    <option value="iron-salt-treatment">Iron / Salt Water Treatment</option>
+                    <option value="pure-water-machine">Installation of Pure Water Machines</option>
+                    <option value="property-treatment">Commercial / Residential / Ag Water Treatment</option>
+                    <option value="plumbing-tanks">General Plumbing &amp; Overhead Storage Tanks</option>
+                    <option value="machine-purchase">Drilling Machine Purchase Inquiry</option>
+                    <option value="tool-purchase">Drilling Tool &amp; Spare Part Inquiry</option>
+                  </select>
+                  <span class="field__error" data-error-for="inq-topic"></span>
+                </div>
+                <div class="field">
+                  <label for="inq-zone" class="field__label">Service Region <span class="field__req">*</span></label>
+                  <input id="inq-zone" name="zone" type="text" class="field__input" placeholder="e.g., Taifa, Accra, Tema, Kasoa, Kumasi..." required>
+                  <span class="field__error" data-error-for="inq-zone"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-msg" class="field__label">Project Scope &amp; Water Requirements <span class="field__req">*</span></label>
+                <textarea id="inq-msg" name="message" class="field__textarea" placeholder="Share site location, daily water demand (L/day), or existing borehole issues..." required></textarea>
+                <span class="field__error" data-error-for="inq-msg"></span>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+                <span style="font-size:0.9rem; color:var(--ink-500);">Need a fixed survey date? <a href="booking.html" class="text-link">Use Survey Scheduler &rarr;</a></span>
+                <button type="submit" class="btn btn--primary">Submit Dispatch Inquiry</button>
+              </div>
+            </form>
+
+            <div id="inquiry-confirmation" class="dossier-box" hidden aria-live="polite">
+              <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:10px;">
+                <div>
+                  <span class="label-blue">Ticket Logged</span>
+                  <h2 style="font-size:1.5rem; margin-top:4px;">Inquiry Received by Dispatch</h2>
+                </div>
+                <strong class="mono" style="font-size:1.1rem; color:var(--black);" data-inq-ref>REQ-2026-0000</strong>
+              </div>
+              <p style="font-size:1rem; color:var(--ink-700);" data-inq-summary></p>
+              <div class="aquifer-note">
+                <strong>Email Delivery Status:</strong> <span data-inq-email-status>Sending inquiry straight to Seborholehaulage@gmail.com...</span>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:12px;">
+                <a href="mailto:Seborholehaulage@gmail.com" class="btn btn--primary" data-mailto-inquiry>Send via Email App</a>
+                <a href="booking.html" class="btn btn--secondary">Proceed to Survey Booking</a>
+                <button type="button" class="btn btn--secondary" data-inquiry-reset>Send Another Inquiry</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="booking-sidebar">
+            <span class="label-blue" style="color:var(--water-500);">Direct Channels</span>
+            <h3 style="font-size:1.3rem;">Operations &amp; Direct Dispatch</h3>
+            <div class="summary-list">
+              <div class="summary-row">
+                <span class="summary-row__k">Tel (Primary)</span>
+                <a href="tel:0246992626" class="summary-row__v tabular">0246992626</a>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row__k">Tel (Alt)</span>
+                <a href="tel:0556739208" class="summary-row__v tabular">0556739208</a>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row__k">Email</span>
+                <a href="mailto:Seborholehaulage@gmail.com" class="summary-row__v">Seborholehaulage@gmail.com</a>
+              </div>
+            </div>
+            <p style="font-size:0.875rem; color:#D4D4D4;">
+              <strong>Location:</strong><br>
+              Near Taifa Station
+            </p>
+            <div style="font-family:var(--font-mono); font-size:12px; color:#A3A3A3;">
+              Mon–Fri: 06:30 – 19:00 &middot; Sat: 07:30 – 16:00
+            </div>
+            <a href="booking.html" class="btn btn--primary">Book Site Survey Directly</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section--subtle" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__main">
+            <span class="eyebrow">Technical FAQs</span>
+            <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="true" aria-controls="faq-1">
+              <span>Do you guarantee hitting water before drilling starts?</span>
+              <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-1" class="accordion-panel">
+              Groundwater is a natural geological resource, so ethical hydrogeologists never claim 100% blind certainty. However, by conducting 1D/2D electrical resistivity profiling beforehand, SE Borehole maintains a <strong>98.4% productive strike rate</strong> and identifies target depth bands before you commit rig mobilization costs.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-2">
+              <span>Who handles water extraction permits and regulatory filings?</span>
+              <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-2" class="accordion-panel" hidden>
+              For commercial, agricultural, and municipal installations, our hydrogeology desk prepares the technical site dossier, lithology log, and yield certificate required by regional water authorities. Residential permit rules vary by zone and are confirmed during your initial site survey.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-3">
+              <span>What access width and clearance does a drilling truck require?</span>
+              <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-3" class="accordion-panel" hidden>
+              Our compact urban unit (RIG-01) passes through 3.2m gates with an 11m vertical overhead clearance over the drill pad. Heavy 6x6 units (RIG-04 / RIG-09) require 3.8m gate width and a firm 9m &times; 4m operating pad.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-4">
+              <span>How long does a typical borehole project take from survey to water?</span>
+              <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-4" class="accordion-panel" hidden>
+              Residential boreholes (80–120m) typically complete drilling, casing, and flushing in 2–4 days, with yield testing and pump commissioning finished within 5–7 total days. Deep commercial or municipal boreholes take 10–24 days including 72-hour pump testing and lab analysis.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-5">
+              <span>What casing grades do you install?</span>
+              <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-5" class="accordion-panel" hidden>
+              We install virgin food-grade Class 12 threaded blue uPVC (150mm–200mm) for residential and commercial sites, and Schedule-40 carbon steel with 304/316L stainless wedge-wire screens for high-capacity municipal and industrial wells.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="faq-6">
+              <span>How are drilling milestones invoiced?</span>
+              <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-6" class="accordion-panel" hidden>
+              Milestone-based invoicing: (1) Survey fee upfront, (2) Rig mobilization &amp; baseline meterage deposit prior to dispatch, (3) Actual drilled depth &amp; casing reconciliation upon borehole completion, and (4) Pump supply &amp; commissioning balance after yield test verification.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-mark" style="margin-bottom:14px;">
+            <span class="footer-logo-wrap">
+              <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo" style="height:36px;">
+            </span>
+            <span class="brand-mark__text">
+              <span class="brand-mark__name" style="color:#FFFFFF;">SE BOREHOLE</span>
+              <span class="brand-mark__sub" style="color:#A3A3A3;">Water &amp; Geotechnical Engineering</span>
+            </span>
+          </a>
+          <p style="font-size:0.9rem; color:#A3A3A3;">Direct access to field hydrogeologists and rig dispatch coordinators.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="why-us.html">Why Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="media.html">Media Gallery</a></li>
+            <li><a href="booking.html">Book Survey</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <ul class="footer-links">
+            <li><a href="tel:0246992626">0246992626</a> / <a href="tel:0556739208">0556739208</a></li>
+            <li><a href="mailto:Seborholehaulage@gmail.com">Seborholehaulage@gmail.com</a></li>
+            <li>Location: Near Taifa Station</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SE Borehole Engineering.</span>
+        <span>Location: Near Taifa Station &middot; Tel: 0246992626 / 0556739208</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./scripts/main.js"></script>
+</body>
+</html>

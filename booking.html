@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Site Survey &amp; Drilling Assessment | SE Borehole Engineering</title>
+  <meta name="description"
+    content="Schedule a geophysical groundwater survey, turnkey borehole drilling mobilization, solar pump sizing, or yield test with live mobilization summary and .ics calendar export.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="index.html" class="brand-mark" aria-label="SE Borehole Engineering Home">
+        <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo">
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">SE BOREHOLE</span>
+          <span class="brand-mark__sub">Water &amp; Geotechnical Engineering</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="sales.html" class="nav-link">Sales</a>
+        <a href="our-work.html" class="nav-link">Our Work</a>
+        <a href="why-us.html" class="nav-link">Why Us</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="connect.html" class="nav-link">Connect</a>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary" aria-current="page">Book Survey</a>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer"
+          aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo" class="brand-mark__logo"
+        style="height:34px;">
+      <button type="button" class="mobile-drawer__close" data-nav-close aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Links">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="sales.html" class="mobile-drawer__link">Sales</a>
+      <a href="our-work.html" class="mobile-drawer__link">Our Work</a>
+      <a href="why-us.html" class="mobile-drawer__link">Why Us</a>
+      <a href="media.html" class="mobile-drawer__link">Media</a>
+      <a href="connect.html" class="mobile-drawer__link">Connect</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="booking.html" class="btn btn--primary" style="width:100%;" aria-current="page">Book Survey</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-banner no-print">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span aria-current="page">Book Site Survey &amp; Drilling</span>
+        </nav>
+        <span class="eyebrow">Dispatch Scheduler</span>
+        <h1 class="page-banner__title">Book a Geophysical Survey or Drilling Assessment</h1>
+        <p class="page-banner__lead">Complete the three sections below. Your live mobilization summary updates
+          automatically, and confirmation generates a downloadable calendar invite (<code>.ics</code>).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="prefill-banner" class="aquifer-note no-print" style="margin-bottom:28px;" hidden>
+          <strong>Loaded Technical Context:</strong> <span data-prefill-text></span>
+        </div>
+
+        <div class="booking-layout">
+          <div>
+            <form id="booking-form" class="clean-form" novalidate>
+              <div>
+                <h2 class="form-step-title">
+                  <span>Service Selection</span>
+                </h2>
+                <div class="choice-grid">
+                  <label class="choice-option">
+                    <input type="radio" name="service" value="geophysical-survey" checked>
+                    <span class="choice-option__title">Detecting of Underground Water</span>
+                    <span class="choice-option__sub">Geophysical aquifer survey &amp; target pegging</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="service" value="turnkey-drilling">
+                    <span class="choice-option__title">Borehole Drilling</span>
+                    <span class="choice-option__sub">DTH/rotary drilling, casing &amp; flushing</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="service" value="pump-solar">
+                    <span class="choice-option__title">Pump Installation</span>
+                    <span class="choice-option__sub">Submersible AC/DC &amp; solar pump installation</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="service" value="water-treatment">
+                    <span class="choice-option__title">Iron, Salt &amp; Water Treatment / Pure Water</span>
+                    <span class="choice-option__sub">Iron/salt removal, commercial/ag/home treatment &amp; pure water
+                      machines</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="service" value="plumbing-tanks">
+                    <span class="choice-option__title">Plumbing &amp; Overhead Storage Tanks</span>
+                    <span class="choice-option__sub">General plumbing, tank towers &amp; water reservoirs</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="service" value="yield-rehab">
+                    <span class="choice-option__title">Yield Test / Rehabilitation</span>
+                    <span class="choice-option__sub">24–72h drawdown test, flushing or CCTV check</span>
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <h2 class="form-step-title">
+                  <span>Site Details</span>
+                </h2>
+                <div class="form-row" style="margin-bottom:16px;">
+                  <div class="field">
+                    <label for="bk-property" class="field__label">Property / Sector Type <span
+                        class="field__req">*</span></label>
+                    <select id="bk-property" name="property" class="field__select" required>
+                      <option value="commercial">Commercial / Real Estate Facility</option>
+                      <option value="residential">Residential Property</option>
+                      <option value="agricultural">Agricultural / Irrigation Estate</option>
+                      <option value="municipal">Municipal / Community Water</option>
+                    </select>
+                    <span class="field__error" data-error-for="bk-property"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bk-zone" class="field__label">Service Region <span class="field__req">*</span></label>
+                    <input id="bk-zone" name="zone" type="text" class="field__input"
+                      placeholder="e.g., Taifa, Accra, Tema, Kasoa, Kumasi..." required>
+                    <span class="field__error" data-error-for="bk-zone"></span>
+                  </div>
+                </div>
+
+                <div class="field" style="margin-bottom:16px;">
+                  <label for="bk-address" class="field__label">Site Street Address or GPS Coordinates <span
+                      class="field__req">*</span></label>
+                  <input id="bk-address" name="address" type="text" class="field__input"
+                    placeholder="e.g., Near Taifa Station or GPS coordinates" required>
+                  <span class="field__error" data-error-for="bk-address"></span>
+                </div>
+
+                <div class="form-row">
+                  <label class="checkbox-row">
+                    <input id="bk-gate" type="checkbox" name="gateClear" checked>
+                    <span>Site gate access width is &ge; 3.2 meters for entry</span>
+                  </label>
+                  <label class="checkbox-row">
+                    <input id="bk-overhead" type="checkbox" name="overheadClear">
+                    <span>Drill zone has &ge; 11m overhead clearance (no overhead wires)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <h2 class="form-step-title">
+                  <span>Schedule &amp; Contact Information</span>
+                </h2>
+                <div class="form-row" style="margin-bottom:16px;">
+                  <div class="field">
+                    <label for="bk-date" class="field__label">Preferred Survey Date <span
+                        class="field__req">*</span></label>
+                    <input id="bk-date" name="date" type="date" class="field__input" required>
+                    <span class="field__error" data-error-for="bk-date"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bk-window" class="field__label">Arrival Time Window <span
+                        class="field__req">*</span></label>
+                    <select id="bk-window" name="window" class="field__select" required>
+                      <option value="morning">Morning (08:00 – 11:00)</option>
+                      <option value="midday">Midday (11:30 – 14:30)</option>
+                      <option value="afternoon">Afternoon (15:00 – 17:30)</option>
+                    </select>
+                    <span class="field__error" data-error-for="bk-window"></span>
+                  </div>
+                </div>
+
+                <div class="form-row" style="margin-bottom:16px;">
+                  <div class="field">
+                    <label for="bk-name" class="field__label">Full Name <span class="field__req">*</span></label>
+                    <input id="bk-name" name="fullName" type="text" class="field__input"
+                      placeholder="e.g., Elena Brooks" required>
+                    <span class="field__error" data-error-for="bk-name"></span>
+                  </div>
+                  <div class="field">
+                    <label for="bk-phone" class="field__label">Phone / WhatsApp <span
+                        class="field__req">*</span></label>
+                    <input id="bk-phone" name="phone" type="tel" class="field__input" placeholder="0246992626"
+                      required>
+                    <span class="field__error" data-error-for="bk-phone"></span>
+                  </div>
+                </div>
+
+                <div class="field" style="margin-bottom:16px;">
+                  <label for="bk-email" class="field__label">Email Address <span class="field__req">*</span></label>
+                  <input id="bk-email" name="email" type="email" class="field__input" placeholder="projects@company.com"
+                    required>
+                  <span class="field__error" data-error-for="bk-email"></span>
+                </div>
+
+                <div class="field">
+                  <label for="bk-notes" class="field__label">Additional Engineering Notes</label>
+                  <textarea id="bk-notes" name="notes" class="field__textarea"
+                    placeholder="Target water flow, existing tank capacity, gate security protocols, or prior boreholes nearby..."></textarea>
+                </div>
+              </div>
+
+              <div style="display:flex; justify-content:flex-end;">
+                <button type="submit" class="btn btn--primary">Confirm Survey Booking &amp; Generate Dossier</button>
+              </div>
+            </form>
+
+            <!-- Booking Confirmation Dossier -->
+            <div id="booking-dossier" class="dossier-box" hidden aria-live="polite">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:12px;">
+                <div>
+                  <span class="label-blue">Confirmed Dispatch Request</span>
+                  <h2 style="font-size:1.6rem; margin-top:4px;">Booking Confirmation Dossier</h2>
+                  <p class="mono" style="font-size:12px; color:var(--ink-500); margin-top:2px;" data-dos-time>Logged</p>
+                </div>
+                <div style="text-align:right;">
+                  <span class="mono" style="font-size:11px; color:var(--ink-500); display:block;">REFERENCE ID</span>
+                  <strong class="mono" style="font-size:1.25rem; color:var(--black);"
+                    data-dos-ref>SEB-2026-0000</strong>
+                </div>
+              </div>
+
+              <div class="spec-rows">
+                <div class="spec-row"><span class="spec-row__k">Service</span><span class="spec-row__v"
+                    data-dos-service></span></div>
+                <div class="spec-row"><span class="spec-row__k">Sector</span><span class="spec-row__v"
+                    data-dos-property></span></div>
+                <div class="spec-row"><span class="spec-row__k">Service Region</span><span class="spec-row__v"
+                    data-dos-zone></span></div>
+                <div class="spec-row"><span class="spec-row__k">Mobilization</span><span class="spec-row__v"
+                    data-dos-mob></span></div>
+                <div class="spec-row"><span class="spec-row__k">Site Address</span><span class="spec-row__v"
+                    data-dos-address></span></div>
+                <div class="spec-row"><span class="spec-row__k">Schedule</span><span class="spec-row__v tabular"
+                    data-dos-schedule></span></div>
+                <div class="spec-row"><span class="spec-row__k">Client Contact</span><span class="spec-row__v"
+                    data-dos-client></span></div>
+                <div class="spec-row"><span class="spec-row__k">Notes</span><span class="spec-row__v"
+                    data-dos-notes></span></div>
+              </div>
+
+              <div class="aquifer-note">
+                <strong>Email Delivery Status:</strong> <span data-dos-email-status>Sending booking straight to Seborholehaulage@gmail.com...</span>
+              </div>
+
+              <div class="no-print" style="display:flex; flex-wrap:wrap; gap:12px;">
+                <a href="mailto:Seborholehaulage@gmail.com" class="btn btn--primary" data-mailto-booking>Send via Email App</a>
+                <button type="button" class="btn btn--secondary" data-download-ics>Download .ICS Calendar Invite</button>
+                <button type="button" class="btn btn--secondary" data-print-dossier>Print Summary</button>
+                <button type="button" class="btn btn--secondary" data-booking-reset>Edit / New Booking</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="booking-sidebar no-print" aria-label="Live Booking Summary">
+            <span class="label-blue" style="color:var(--water-500);">Live Summary</span>
+            <h3>Site Assessment</h3>
+
+            <div class="summary-list">
+              <div class="summary-row">
+                <span class="summary-row__k">Service</span>
+                <span class="summary-row__v" data-sum-service>Detecting of Underground Water</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row__k">Sector</span>
+                <span class="summary-row__v" data-sum-property>Commercial / Real Estate Facility</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row__k">Region</span>
+                <span class="summary-row__v" data-sum-zone>Enter region</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row__k">Date</span>
+                <span class="summary-row__v tabular" data-sum-date>Select date</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row__k">Window</span>
+                <span class="summary-row__v" data-sum-window>Morning (08:00 – 11:00)</span>
+              </div>
+            </div>
+
+            <div style="font-family:var(--font-mono); font-size:12px; color:#A3A3A3;">
+              Tel: <a href="tel:0246992626" style="color:#FFFFFF; text-decoration:underline;">0246992626</a> / <a href="tel:0556739208" style="color:#FFFFFF; text-decoration:underline;">0556739208</a><br>
+              Email: <a href="mailto:Seborholehaulage@gmail.com" style="color:#FFFFFF; text-decoration:underline;">Seborholehaulage@gmail.com</a><br>
+              Location: Near Taifa Station
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-mark" style="margin-bottom:14px;">
+            <span class="footer-logo-wrap">
+              <img src="./assets/images/logo-se.png" width="496" height="580" alt="SE Borehole Logo"
+                class="brand-mark__logo" style="height:36px;">
+            </span>
+            <span class="brand-mark__text">
+              <span class="brand-mark__name" style="color:#FFFFFF;">SE BOREHOLE</span>
+              <span class="brand-mark__sub" style="color:#A3A3A3;">Water &amp; Geotechnical Engineering</span>
+            </span>
+          </a>
+          <p style="font-size:0.9rem; color:#A3A3A3;">Interactive site survey scheduler with instant dossier generation.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="why-us.html">Why Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Operations</h4>
+          <ul class="footer-links">
+            <li><a href="media.html">Media Gallery</a></li>
+            <li><a href="connect.html">Connect &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <ul class="footer-links">
+            <li><a href="tel:0246992626">0246992626</a> / <a href="tel:0556739208">0556739208</a></li>
+            <li><a href="mailto:Seborholehaulage@gmail.com">Seborholehaulage@gmail.com</a></li>
+            <li>Location: Near Taifa Station</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SE Borehole Engineering.</span>
+        <span>Client-side .ics export &amp; validation active.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./scripts/main.js"></script>
+</body>
+
+</html>
