@@ -315,7 +315,7 @@
           casing: casingCode,
           depth: depthText
         });
-        bookLink.setAttribute("href", "booking.html?" + params.toString());
+        bookLink.setAttribute("href", "/booking?" + params.toString());
       }
     }
 
@@ -408,7 +408,7 @@
       if (mSummary) mSummary.textContent = item.dataset.summary || "";
       if (mLithology) mLithology.textContent = item.dataset.lithology || "";
       if (mBook) {
-        mBook.href = "booking.html?service=turnkey-drilling&sector=" + encodeURIComponent(item.dataset.projectSector || "commercial");
+        mBook.href = "/booking?service=turnkey-drilling&sector=" + encodeURIComponent(item.dataset.projectSector || "commercial");
       }
 
       modal.hidden = false;
@@ -552,7 +552,7 @@
       if (outRigs) outRigs.textContent = z.rigs;
       if (outNotes) outNotes.textContent = z.notes;
       if (outLink) {
-        outLink.href = "booking.html?zone=" + encodeURIComponent("zone-" + id.toLowerCase());
+        outLink.href = "/booking?zone=" + encodeURIComponent("zone-" + id.toLowerCase());
         outLink.textContent = "Book Survey in Zone " + id;
       }
     }

@@ -2,5 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/seboreho/public_html/
-    - /bin/cp -f index.html services.html sales.html our-work.html why-us.html media.html connect.html booking.html $DEPLOYPATH
+    - /bin/cp -f .htaccess index.html services.html sales.html our-work.html why-us.html media.html connect.html booking.html $DEPLOYPATH
     - /bin/cp -Rf styles scripts assets $DEPLOYPATH
