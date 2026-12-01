@@ -1205,7 +1205,7 @@
           "DTEND:" + cleanDate + "T" + endTime,
           "SUMMARY:SE Borehole Survey - " + b.service + " (" + b.refId + ")",
           "LOCATION:" + b.address.replace(/,/g, "\\,"),
-          "DESCRIPTION:Reference: " + b.refId + "\\nClient: " + b.name + "\\nRegion: " + b.zone + "\\nTel: 0246992626 / 0556739208\\nEmail: Seborholehaulage@gmail.com\\nLocation: Near Taifa Station",
+          "DESCRIPTION:Reference: " + b.refId + "\\nClient: " + b.name + "\\nRegion: " + b.zone + "\\nTel: 0246992626 / 0556739208\\nEmail: Seborholehaulage@gmail.com\\nLocation: Accra-Taifa Market-Pentecost, Opposite Acasa Plus Ventures",
           "STATUS:CONFIRMED",
           "END:VEVENT",
           "END:VCALENDAR"
