@@ -668,7 +668,7 @@
     }
   }
 
-  const DISPATCH_EMAIL = "Seborholehaulage@gmail.com";
+  const DISPATCH_EMAIL = "seboreholehaulageservices@gmail.com";
   const FORMSUBMIT_ENDPOINT = "https://formsubmit.co/ajax/" + DISPATCH_EMAIL;
 
   function buildMailtoHref(subject, bodyLines) {
@@ -707,7 +707,7 @@
       }
       if (options.statusEl) {
         options.statusEl.textContent = delivered
-          ? ("Sent straight to " + DISPATCH_EMAIL + ". (First-time setup on a live website: open Seborholehaulage@gmail.com once and confirm the FormSubmit activation email.)")
+          ? ("Sent straight to " + DISPATCH_EMAIL + ". (First-time setup on a live website: open seboreholehaulageservices@gmail.com once and confirm the FormSubmit activation email.)")
           : (fallbackReason + " Pre-filled email for " + DISPATCH_EMAIL + " is ready below.");
       }
       if (!delivered && options.mailtoBtn && window.location.protocol === "file:") {
@@ -1205,7 +1205,7 @@
           "DTEND:" + cleanDate + "T" + endTime,
           "SUMMARY:SE Borehole Survey - " + b.service + " (" + b.refId + ")",
           "LOCATION:" + b.address.replace(/,/g, "\\,"),
-          "DESCRIPTION:Reference: " + b.refId + "\\nClient: " + b.name + "\\nRegion: " + b.zone + "\\nTel: 0246992626 / 0556739208\\nEmail: Seborholehaulage@gmail.com\\nLocation: Accra-Taifa Market-Pentecost, Opposite Acasa Plus Ventures",
+          "DESCRIPTION:Reference: " + b.refId + "\\nClient: " + b.name + "\\nRegion: " + b.zone + "\\nTel: 0246992626 / 0556739208\\nEmail: seboreholehaulageservices@gmail.com\\nLocation: Accra-Taifa Market-Pentecost, Opposite Acasa Plus Ventures",
           "STATUS:CONFIRMED",
           "END:VEVENT",
           "END:VCALENDAR"

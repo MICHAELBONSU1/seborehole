@@ -9,16 +9,16 @@ A clean, production-grade, static multi-page HTML/CSS/JS website built for **SE 
 - `our-work.html` — Filterable sector case studies (`Municipal`, `Commercial`, `Agricultural`, `Residential`) with technical completion log modals.
 - `why-us.html` — Controlled 4-stage borehole delivery process, rig fleet specifications table, transparent cost drivers, and structural warranty guarantees.
 - `media.html` — Filterable **Company Field Photography Gallery** with full-screen keyboard-accessible lightbox.
-- `connect.html` — Direct dispatch channels (`0246992626` / `0556739208`, `Seborholehaulage@gmail.com`, `Accra-Taifa Market-Pentecost, Opposite Acasa Plus Ventures`), service coverage summary, validated **Request Quote / Inquiry Form** wired to FormSubmit + `mailto:` fallback, and expandable FAQ accordion.
+- `connect.html` — Direct dispatch channels (`0246992626` / `0556739208`, `seboreholehaulageservices@gmail.com`, `Accra-Taifa Market-Pentecost, Opposite Acasa Plus Ventures`), service coverage summary, validated **Request Quote / Inquiry Form** wired to FormSubmit + `mailto:` fallback, and expandable FAQ accordion.
 - `booking.html` — Full interactive **Survey & Drilling Scheduler** supporting URL parameter prefill, live sticky summary sidebar, FormSubmit + `mailto:` dispatch, confirmation dossier, `.ics` calendar invite download, and print summary.
 
 ---
 
 ## 1. Contact & Dispatch Configuration
 - **Phone:** `0246992626` / `0556739208`
-- **Email:** `Seborholehaulage@gmail.com`
+- **Email:** `seboreholehaulageservices@gmail.com`
 - **Location:** Accra-Taifa Market-Pentecost, Opposite Acasa Plus Ventures
-- **Form Delivery:** Both `connect.html` (`#connect-inquiry-form`) and `booking.html` (`#booking-form`) submit to `https://formsubmit.co/ajax/Seborholehaulage@gmail.com` when served over HTTP/HTTPS (with an automatic `mailto:` fallback for offline/local `file://` preview). *Note: When deploying live, submit once and confirm the one-time FormSubmit activation link sent to `Seborholehaulage@gmail.com`.*
+- **Form Delivery:** Both `connect.html` (`#connect-inquiry-form`) and `booking.html` (`#booking-form`) submit to `https://formsubmit.co/ajax/seboreholehaulageservices@gmail.com` when served over HTTP/HTTPS (with an automatic `mailto:` fallback for offline/local `file://` preview). *Note: When deploying live, submit once and confirm the one-time FormSubmit activation link sent to `seboreholehaulageservices@gmail.com`.*
 
 ---
 
