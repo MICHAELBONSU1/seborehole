@@ -2,6 +2,11 @@ DirectoryIndex index.html
 
 RewriteEngine On
 
+# Force canonical HTTPS and non-www host
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.seborehole\.com$ [NC]
+RewriteRule ^(.*)$ https://seborehole.com/$1 [R=301,L]
+
 # Redirect /index.html or /index to /
 RewriteCond %{THE_REQUEST} \s/+(?:index\.html|index)(?:[?\s]) [NC]
 RewriteRule ^ / [R=301,L]
